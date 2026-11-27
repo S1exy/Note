@@ -4,51 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "9496285b0fbb5f4f",
+        "id": "29eb4bf726e108b9",
         "type": "tabs",
         "children": [
           {
-            "id": "389f486de2d99954",
+            "id": "6a768b2da4ddfc41",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Introduction_Method_中文.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Introduction_Method_中文"
-            }
-          },
-          {
-            "id": "686206d3949b4487",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "未命名/初稿.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "初稿"
-            }
-          },
-          {
-            "id": "1d0dcdb324efc2f3",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.15.1"
+              "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 266.5,
-    "collapsed": true
+    "width": 266.5
   },
   "right": {
     "id": "78109f30b7d0acc4",
@@ -225,13 +193,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1d0dcdb324efc2f3",
+  "active": "6a768b2da4ddfc41",
   "lastOpenFiles": [
+    "Introduction_Method_中文.md",
+    "未命名/初稿.md",
     "精选05_17_18_19_20合成图.pdf",
     "Pasted image 20261022002237.png",
     "Pasted image 20261022000158.png",
-    "Introduction_Method_中文.md",
-    "未命名/初稿.md",
     "Pasted image 20261022000152.png",
     "代际共生视角下社区服务消费市场的供需错配与服务补位研究.md",
     "Introduction_Method_中文_CVPR修订.md",
@@ -272,7 +240,6 @@
     "03_科研调研/服创.pdf",
     "03_科研调研/思路1.md",
     "03_科研调研/学习汇报.md",
-    "03_科研调研/未命名.base",
     "未命名.canvas"
   ]
 }
